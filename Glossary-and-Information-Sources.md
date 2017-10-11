@@ -6,4 +6,4 @@
 [1] - https://en.wikipedia.org/wiki/User_(computing)
 
 ## License
-(open source license for our project)
+See [LICENSE](https://github.com/CMPUT301F17T21/StylePoints/blob/master/LICENSE) in the root of this repository.
