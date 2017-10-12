@@ -1,1 +1,69 @@
 # Habits/Habit Event Use Cases
+
+
+| Use case reference number... | |
+| --- | --- |
+| Use Case Name | AddHabit |
+| Participating Actors |   |
+| Goal | User can add a new habit |
+| Trigger | User presses the Add button |
+| Precondition | Viewing Habit list |
+| Postcondition | Habit is added to Habit list |
+| Basic Flow 1 | User presses 'New' button |
+| 2 | Switch to 'NewHabit' activity |
+| 3 | System prompts for Habit title, reason, date to start, days active |
+| 4 | User presses done/finish |
+| 5 | System adds new Habit to backend/elastic search |
+| 6 | Return to List Habit Activity |
+| Exceptions  4a | If a habit with that title for that user already exists |
+| 4a.1 | System displays error |
+| 4a.2 | System returns to step 4 | 
+| 4b | Habit title more than 20 characters |
+| 4b.1 | System displays error for the title |
+| 4b.2 | System returns to step 4 |
+| 4c | Habit reason is more than 30 characters |
+| 4c.1 | System displays error for reason |
+| 4c.2 | System returns to step 4 | 
+| Related User stories | US 01.01.01 <br/> US 01.02.01 <br/> US 01.06.01 |
+
+
+| Use case reference number... | |
+| --- | --- |
+| Use Case Name | AddHabitEvent |
+| Participating Actors | participant |
+| Goal | User can add an event where they completed one of their Habits |
+| Trigger | ...click on add event???.... |
+| Precondition | User logged in |
+| Postcondition | Habit status is displayed in main activity |
+| Basic Flow 1 | User presses 'AddEvent' button |
+| 2 | Switch to 'AddEvent' activity |
+| 3 | System prompts for three optional fields: comment, photograph, geolocation |
+| 4 | User presses done/finish |
+| 5 | System adds new event to backend/elastic search |
+| 6 | Return to ...habit view????... |
+| Exceptions  4 | Comment is more than 20 characters |
+| 4.1 | Display error under comment field |
+| 4.2 | return to step 3 |
+| Related User stories | US 02.01.01 <br/> US 02.02.01 <br/> US 02.03.01 <br/> US 06.01.01 |
+ 
+
+
+| Use case reference number... | |
+| --- | --- |
+| Use Case Name | ViewHabitList |
+| Participating Actors |   |
+| Goal | User can view their current habits |
+| Trigger | User selects HabitList from main screen |
+| Precondition | User logged in |
+| Related User stories | US 01.03.01 <br/> US 01.07.01 <br/> US 01.08.01 <br/>  |
+
+
+| Use case reference number... | |
+| --- | --- |
+| Use Case Name | ViewHabit |
+| Participating Actors | participant |
+| Goal | User can view their habit details and habit event history |
+| Trigger | User selects a habit from the ViewHabitList activity |
+| Precondition | User logged in, habit selected |
+| Postcondition | Display habit details |
+| Related User stories | US 01.03.01 |
