@@ -56,6 +56,22 @@
 
 
 
+| UC 01.03 | |
+| --- | --- |
+| Use Case Name | DeleteHabit |
+| Participating Actors |   |
+| Goal | User can delete an existing habit |
+| Trigger | User presses the delete button |
+| Precondition | Editing a habit |
+| Postcondition | Related habit events also deleted |
+| Basic Flow 1 | User presses 'delete' button |
+| 3 | System prompts for confirmation |
+| 4 | System removes Habit from backend/elastic search |
+| 5 | Return to List Habit Activity |
+| Related User stories | US 01.05.01 |
+
+
+
 | UC 01.06 | |
 | --- | --- |
 | Use Case Name | AddHabitEvent |
