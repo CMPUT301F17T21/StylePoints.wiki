@@ -1,4 +1,4 @@
-# Habits/Habit Event Use Cases
+## Habits/Habit Event Use Cases
 
 
 | Use case reference number... | |
