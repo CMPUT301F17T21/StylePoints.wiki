@@ -11,4 +11,4 @@
 [2] - http://www.webopedia.com/TERM/F/follower.html
 
 ## License
-See [LICENSE](https://github.com/CMPUT301F17T21/StylePoints/blob/master/LICENSE) in the root of this repository.
+See [LICENSE](https://github.com/CMPUT301F17T21/StylePoints/blob/master/LICENSE) in the root of this repository (Apache Version 2.0).
