@@ -4,7 +4,7 @@
 | UC 01.01 | |
 | --- | --- |
 | Use Case Name | AddHabit |
-| Participating Actors |   |
+| Participating Actors | habit participant |
 | Goal | User can add a new habit |
 | Trigger | User presses the Add button |
 | Precondition | Viewing Habit list |
@@ -32,7 +32,7 @@
 | UC 01.02 | |
 | --- | --- |
 | Use Case Name | EditHabit |
-| Participating Actors |   |
+| Participating Actors | habit participant |
 | Goal | User can edit an existing habit |
 | Trigger | User presses the edit button |
 | Precondition | Viewing a Habit |
@@ -59,7 +59,7 @@
 | UC 01.03 | |
 | --- | --- |
 | Use Case Name | DeleteHabit |
-| Participating Actors |   |
+| Participating Actors | habit participant |
 | Goal | User can delete an existing habit |
 | Trigger | User presses the delete button |
 | Precondition | Editing a habit |
@@ -74,7 +74,7 @@
 | UC 01.04 | |
 | --- | --- |
 | Use Case Name | ViewHabit |
-| Participating Actors | participant |
+| Participating Actors | habit participant |
 | Goal | User can view their habit details and habit event history |
 | Trigger | User selects a habit from the ViewHabitList activity |
 | Precondition | User logged in, habit selected |
@@ -86,7 +86,7 @@
 | UC 01.05 | |
 | --- | --- |
 | Use Case Name | ViewHabitList |
-| Participating Actors |   |
+| Participating Actors | habit participant |
 | Goal | User can view their current habits |
 | Trigger | User selects HabitList from main screen |
 | Precondition | User logged in |
@@ -97,9 +97,9 @@
 | UC 01.06 | |
 | --- | --- |
 | Use Case Name | AddHabitEvent |
-| Participating Actors | participant |
+| Participating Actors | habit participant |
 | Goal | User can add an event where they completed one of their Habits |
-| Trigger | ...click on add event???.... |
+| Trigger | click add button |
 | Precondition | User logged in |
 | Postcondition | Habit status is displayed in main activity |
 | Basic Flow 1 | User presses 'AddEvent' button |
@@ -107,7 +107,7 @@
 | 3 | System prompts for three optional fields: comment, photograph, geolocation |
 | 4 | User presses done/finish |
 | 5 | System adds new event to backend/elastic search |
-| 6 | Return to ...habit view????... |
+| 6 | Return to habit view |
 | Exceptions  4 | Comment is more than 20 characters |
 | 4.1 | Display error under comment field |
 | 4.2 | return to step 3 |
@@ -119,10 +119,10 @@
 | UC 01.07 | |
 | --- | --- |
 | Use Case Name | ViewHabitEvent |
-| Participating Actors |   |
+| Participating Actors | habit participant |
 | Goal | User can view all of the details of a habit event |
-| Trigger | ??? |
-| Precondition | Viewing HabitEvent list ??? |
+| Trigger | Click on habit event in event list |
+| Precondition | Viewing HabitEvent list |
 | Basic Flow 1 | User selects one of the habit events |
 | 2 | Switch to ViewHabitEvent activity |
 | Related User stories | US 02.01.01 <br/> US 02.02.01 <br/> US 02.03.01 <br/> US 02.04.01 <br/> US 06.01.01  |
@@ -132,9 +132,9 @@
 | UC 01.08 | |
 | --- | --- |
 | Use Case Name | EditHabitEvent |
-| Participating Actors | participant |
+| Participating Actors | habit participant |
 | Goal | User can modify an existing habit event |
-| Trigger | ...click on add event???.... |
+| Trigger | edit button pressed |
 | Precondition | Viewing list of habit events for a specific habit |
 | Postcondition | Habit event is updated |
 | Basic Flow 1 | User presses 'Edit' button |
@@ -142,7 +142,7 @@
 | 3 | System prompts for three optional fields: comment, photograph, geolocation |
 | 4 | User presses done/finish |
 | 5 | System modifies the event in backend/elastic search |
-| 6 | Return to habit view ??? |
+| 6 | Return to habit view |
 | Exceptions  4 | Comment is more than 20 characters |
 | 4.1 | Display error under comment field |
 | 4.2 | return to step 3 |
@@ -152,7 +152,7 @@
 | UC 01.09 | |
 | --- | --- |
 | Use Case Name | DeleteHabitEvent |
-| Participating Actors |   |
+| Participating Actors | habit participant |
 | Goal | User can delete an existing habit event |
 | Trigger | User presses the delete button |
 | Precondition | Editing a habit event |
@@ -166,9 +166,9 @@
 | UC 01.10 ||
 | --- | --- |
 | Use Case Name | ViewHabitHistory |
-| Participating Actors | |
+| Participating Actors | habit participant |
 | Goal | View habit history sorted in reverse chronological order |
-| Trigger | ??? |
+| Trigger | press view  |
 | Basic Flow 1 | User selects options to filter by |
 | 2 | System updates list with events that match the filter (type, comment contains word) |
 | Related User stories | 04.01.01 <br/> 04.02.01 <br/> 04.03.01 |
