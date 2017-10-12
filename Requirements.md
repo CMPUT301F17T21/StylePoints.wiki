@@ -28,6 +28,7 @@
 | Exceptions  6 | If that HabitType already exists |
 | 6.1 | System displays error |
 | 6.2 | System returns to step 4 | 
+| Related User stories | US 01.01.01 |
 
 
 | Use case reference number... | |
@@ -41,7 +42,8 @@
 | Basic Flow 1 | User presses 'Add' button |
 | 2 | Switch to 'Add' activity |
 | 3 | Select 'Habit' as what we are adding |
-| 4 | System prompts for Habit title, reason, date to start, days to be active, (optional) comment, (optional) photograph,  |
+| 4 | System prompts for Habit title, reason, date to start, days to be active, (optional) comment, (optional) photograph, 
+ (optional) geolocation|
 | 5 | User presses done/finish |
 | 6 | System adds new Habit to backend/elastic search |
 | 7 | Return to main activity |
@@ -54,3 +56,9 @@
 | 6c | Habit reason is more than 30 characters |
 | 6c.1 | System displays error for reason |
 | 6c.2 | System returns to step 4 |
+| Related User stories | US 01.01.01 |
+|| US 01.02.01 |
+|| US 01.06.01 |
+|| US 02.02.01 |
+|| US 02.03.01 |
+|| US 06.01.01 |
