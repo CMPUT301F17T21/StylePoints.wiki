@@ -1,4 +1,3 @@
-...
 | UC 04.01 | |
 | --- | --- |
 | Use Case Name | Followee Event Geolocation |
