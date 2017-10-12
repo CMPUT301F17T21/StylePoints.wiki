@@ -3,10 +3,10 @@
 | --- | --- |
 | Use Case Name | CreateUser |
 | Participating Actors |   |
-| Goal | To track habits and their corresponding most recent events from other users |
+| Goal | To track the habits and their corresponding most recent events from other users |
 | Trigger | User presses Social Feed button |
-| Precondition | User is online, user is established (created) |
-| Postcondition | User logged in and session stored |
+| Precondition | User is online |
+| Postcondition | Follower user makes no changes to the followee user application |
 | Basic Flow 1 | User presses 'Create Account' button |
 | 2 | Prompt for username, password |
 | 3 | Press 'Create' button |
