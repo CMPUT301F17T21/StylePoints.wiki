@@ -27,6 +27,35 @@
 | Related User stories | US 01.01.01 <br/> US 01.02.01 <br/> US 01.06.01 |
 
 
+
+
+| UC 01.02 | |
+| --- | --- |
+| Use Case Name | EditHabit |
+| Participating Actors |   |
+| Goal | User can edit an existing habit |
+| Trigger | User presses the edit button |
+| Precondition | Viewing a Habit |
+| Postcondition | Habit and its habit events are updated with any changes |
+| Basic Flow 1 | User presses 'edit' button |
+| 2 | Switch to 'EditHabit' activity |
+| 3 | System prompts for Habit title, reason, date to start, days active |
+| 4 | User presses done/finish |
+| 5 | System modifies Habit in backend/elastic search |
+| 6 | Return to List Habit Activity |
+| Exceptions  4a | If a habit with that title for that user already exists |
+| 4a.1 | System displays error |
+| 4a.2 | System returns to step 4 | 
+| 4b | Habit title more than 20 characters |
+| 4b.1 | System displays error for the title |
+| 4b.2 | System returns to step 4 |
+| 4c | Habit reason is more than 30 characters |
+| 4c.1 | System displays error for reason |
+| 4c.2 | System returns to step 4 | 
+| Related User stories | US 01.01.01 <br/> US 01.02.01 <br/> US 01.04.01 <br/> US 01.06.01 |
+
+
+
 | UC 01.06 | |
 | --- | --- |
 | Use Case Name | AddHabitEvent |
