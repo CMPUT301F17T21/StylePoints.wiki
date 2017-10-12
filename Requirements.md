@@ -12,7 +12,7 @@
 
 | Use case reference number... | |
 | --- | --- |
-| Use Case Name | AddNewHabitType |
+| Use Case Name | AddHabitType |
 | Participating Actors |   |
 | Goal | User can add a new type (category?) of habit |
 | Trigger | User presses the Add button |
@@ -57,3 +57,14 @@
 | 6c.2 | System returns to step 4 |
 | Related User stories | US 01.01.01<br/>US 01.02.01<br/>US 01.06.01<br/>US 02.02.01 <br/>US 02.03.01 <br/>US 06.01.01  |
  
+
+
+| Use case reference number... | |
+| --- | --- |
+| Use Case Name | ViewHabitList |
+| Participating Actors |   |
+| Goal | User can view their current habits, with a status indicator on each, sorted by when they are due |
+| Trigger | Login/Main app view (open app from cold start) |
+| Precondition | User logged in |
+| Related User stories | US 01.03.01 <br/> US 01.07.01 <br/> US 01.08.01 <br/>  |
+
