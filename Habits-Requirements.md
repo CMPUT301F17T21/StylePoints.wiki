@@ -1,7 +1,7 @@
 ## Habits/Habit Event Use Cases
 
 
-| Use case reference number... | |
+| UC 01.01 | |
 | --- | --- |
 | Use Case Name | AddHabit |
 | Participating Actors |   |
@@ -27,7 +27,7 @@
 | Related User stories | US 01.01.01 <br/> US 01.02.01 <br/> US 01.06.01 |
 
 
-| Use case reference number... | |
+| UC 01.06 | |
 | --- | --- |
 | Use Case Name | AddHabitEvent |
 | Participating Actors | participant |
@@ -48,7 +48,7 @@
  
 
 
-| Use case reference number... | |
+| UC 01.05 | |
 | --- | --- |
 | Use Case Name | ViewHabitList |
 | Participating Actors |   |
@@ -58,7 +58,7 @@
 | Related User stories | US 01.03.01 <br/> US 01.07.01 <br/> US 01.08.01 <br/>  |
 
 
-| Use case reference number... | |
+| UC 01.04 | |
 | --- | --- |
 | Use Case Name | ViewHabit |
 | Participating Actors | participant |
