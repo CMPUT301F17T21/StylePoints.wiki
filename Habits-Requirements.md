@@ -71,6 +71,28 @@
 | Related User stories | US 01.05.01 |
 
 
+| UC 01.04 | |
+| --- | --- |
+| Use Case Name | ViewHabit |
+| Participating Actors | participant |
+| Goal | User can view their habit details and habit event history |
+| Trigger | User selects a habit from the ViewHabitList activity |
+| Precondition | User logged in, habit selected |
+| Postcondition | Display habit details |
+| Related User stories | US 01.03.01 |
+
+
+
+| UC 01.05 | |
+| --- | --- |
+| Use Case Name | ViewHabitList |
+| Participating Actors |   |
+| Goal | User can view their current habits |
+| Trigger | User selects HabitList from main screen |
+| Precondition | User logged in |
+| Related User stories | US 01.03.01 <br/> US 01.07.01 <br/> US 01.08.01 <br/>  |
+
+
 
 | UC 01.06 | |
 | --- | --- |
@@ -93,22 +115,36 @@
  
 
 
-| UC 01.05 | |
+
+| UC 01.07 | |
 | --- | --- |
-| Use Case Name | ViewHabitList |
+| Use Case Name | ViewHabitEvent |
 | Participating Actors |   |
-| Goal | User can view their current habits |
-| Trigger | User selects HabitList from main screen |
-| Precondition | User logged in |
-| Related User stories | US 01.03.01 <br/> US 01.07.01 <br/> US 01.08.01 <br/>  |
+| Goal | User can view all of the details of a habit event |
+| Trigger | ??? |
+| Precondition | Viewing HabitEvent list ??? |
+| Basic Flow 1 | User selects one of the habit events |
+| 2 | Switch to ViewHabitEvent activity |
+| Related User stories | US 02.01.01 <br/> US 02.02.01 <br/> US 02.03.01 <br/> US 02.04.01 <br/> US 06.01.01  |
 
 
-| UC 01.04 | |
+
+| UC 01.09 | |
 | --- | --- |
-| Use Case Name | ViewHabit |
+| Use Case Name | EditHabitEvent |
 | Participating Actors | participant |
-| Goal | User can view their habit details and habit event history |
-| Trigger | User selects a habit from the ViewHabitList activity |
-| Precondition | User logged in, habit selected |
-| Postcondition | Display habit details |
-| Related User stories | US 01.03.01 |
+| Goal | User can modify an existing habit event |
+| Trigger | ...click on add event???.... |
+| Precondition | Viewing list of habit events for a specific habit |
+| Postcondition | Habit event is updated |
+| Basic Flow 1 | User presses 'Edit' button |
+| 2 | Switch to EditEvent activity |
+| 3 | System prompts for three optional fields: comment, photograph, geolocation |
+| 4 | User presses done/finish |
+| 5 | System modifies the event in backend/elastic search |
+| 6 | Return to habit view ??? |
+| Exceptions  4 | Comment is more than 20 characters |
+| 4.1 | Display error under comment field |
+| 4.2 | return to step 3 |
+| Related User stories | US 02.01.01 <br/> US 02.02.01 <br/> US 02.03.01 <br/> US 02.05.01 <br/> US 06.01.01 |
+ 
