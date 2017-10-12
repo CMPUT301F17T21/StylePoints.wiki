@@ -1,9 +1,9 @@
 
 | UC 03.01 | |
 | --- | --- |
-| Use Case Name | Inter-User Access |
+| Use Case Name | Successful Followee-Follower Relation Establishment |
 | Participating Actors | Follower and Followee (both users with device) |
-| Goal | For user to track the habits and (most recent) events from followee |
+| Goal | Follower can track the habits and (most recent) events from followee |
 | Trigger | User presses Social Feed button |
 | Precondition | Follower and followee are online and can communicate; follower is logged in |
 | Postcondition | Follower can monitor habit and event updates from followee |
