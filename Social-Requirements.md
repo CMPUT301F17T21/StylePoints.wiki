@@ -1,7 +1,7 @@
 
 | UC 03.01 | |
 | --- | --- |
-| Use Case Name | Successful Followee-Follower Relation Establishment |
+| Use Case Name | Social (Successful Followee-Follower Relation Establishment) |
 | Participating Actors | Follower and Followee (both users with device) |
 | Goal | Follower can track the habits and (most recent) events from followee |
 | Trigger | User presses Social Feed button |
