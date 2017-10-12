@@ -1,36 +1,23 @@
 
 | Use case reference number... | |
 | --- | --- |
-| Use Case Name | CreateUser |
-| Participating Actors |   |
-| Goal | To track the habits and their corresponding most recent events from other users |
+| Use Case Name | Inter-User Access |
+| Participating Actors | Follower and Followee (both users with device) |
+| Goal | For user to track the habits and (most recent) events from followee |
 | Trigger | User presses Social Feed button |
-| Precondition | User is online |
-| Postcondition | Follower user makes no changes to the followee user application |
-| Basic Flow 1 | User presses 'Create Account' button |
-| 2 | Prompt for username, password |
-| 3 | Press 'Create' button |
-| Exceptions  3 | Username is not unique |
-| 3.1 | Display error under username |
-| 3.2 | Go to step 2 |
-| 3b | User is offline |
-| 3b.1 | Display error telling user to connect to internet |
-| Related User stories | US 03.01.01 |
-
-
-| Use case reference number... | |
-| --- | --- |
-| Use Case Name | LoginUser |
-| Participating Actors |   |
-| Goal | User can login to their account |
-| Trigger | When a user is not logged in (first start, logged out) |
-| Postcondition | User logged in and sessions stored |
-| Basic Flow 1 | User enters username/password |
-| 2 | Press login button |
-| Exceptions  2a | User doesn't exist |
-| 2a.1 | Display error, (show create new user page?) |
-| 2b | Password incorrect |
-| 2b.1 | Display error under password field|
-| 2c | Device offline |
-| 2c.1 | Display error telling user to connect to internet
-| Related User stories | US 03.01.01 |
+| Precondition | Follower and followee are online and can communicate; follower is logged in |
+| Postcondition | Follower can monitor habit and event updates from followee |
+| Basic Flow 1 | Follower presses Social Feed button, then Check Followee button, then New Followee button|
+| 2 | Follower submit Follow Request Form with specified followee name and optional comment |
+| 3 | Followee presses Social Feed button, then Check Follower button |
+| 4 | Follower request is present in Follower Request ViewList|
+| 5 | Followee presses Accept button for the specified follower request|
+| 6 | Follower is notified that the specific request was accepted |
+| 7 | Follower can monitor followee habits and events updates (through Social Feed Control) |
+| Exception 3.1.1 | Network connection breakdown when Follower submits Follow Request Form|
+| 3.1.2 | Display error on connection error |
+| 3.1.3 | Go to step 2 |
+| Exception 3.2.1 | Network connection breakdown when followee presses Accept button |
+| 3.2.2 | Display error on connection error |
+| 3.2.3 | Go to step 4 |
+| Related User stories | US 05.01.01 - US 05.03.01|
