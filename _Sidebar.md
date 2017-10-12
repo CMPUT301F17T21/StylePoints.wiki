@@ -4,4 +4,6 @@
 * [Requirements](https://github.com/CMPUT301F17T21/StylePoints/wiki/Requirements)
   - [Habits/Habit Events](https://github.com/CMPUT301F17T21/StylePoints/wiki/Habits-Requirements)
   - [Profile](https://github.com/CMPUT301F17T21/StylePoints/wiki/Profile-Requirements)
+  - [Social](https://github.com/CMPUT301F17T21/StylePoints/wiki/Social-Requirements)
+  - [Geolocation/Maps](https://github.com/CMPUT301F17T21/StylePoints/wiki/Geolocation-Requirements)
 * [Glossary](https://github.com/CMPUT301F17T21/StylePoints/wiki/Glossary-and-Information-Sources)
