@@ -1,6 +1,6 @@
 ## Glossary
 * user - A user is a person who uses a computer or network service<sup>[1]</sup>
-* habit - an acquired mode of behavior that has become nearly or completely involuntary<sup>[2]</sup>
+* habit type- an acquired mode of behavior that has become nearly or completely involuntary<sup>[2]</sup>
 * follower - On Twitter, blogs, and other social media sites, a follower is someone who subscribes to receive your updates.<sup>[3]</sup>
 
 
