@@ -129,7 +129,7 @@
 
 
 
-| UC 01.09 | |
+| UC 01.08 | |
 | --- | --- |
 | Use Case Name | EditHabitEvent |
 | Participating Actors | participant |
