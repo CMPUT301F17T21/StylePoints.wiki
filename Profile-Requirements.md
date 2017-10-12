@@ -1,5 +1,5 @@
 
-| Use case reference number... | |
+| UC 02.01 | |
 | --- | --- |
 | Use Case Name | CreateUser |
 | Participating Actors |   |
@@ -18,7 +18,7 @@
 | Related User stories | US 03.01.01 |
 
 
-| Use case reference number... | |
+| UC 02.02 | |
 | --- | --- |
 | Use Case Name | LoginUser |
 | Participating Actors |   |
