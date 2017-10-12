@@ -1,13 +1,8 @@
 # Use Cases
-1. Add habit
-1. View habit
-1. Edit habit
-1. Delete habit
-1. View habits due today
-1. View habit history in reverse chronological order
-1. Ask to follow other user's habits
-1. View habits of people we follow
-
+1. Habits/Habit Events
+1. Profile
+1. Social
+1. Geolocation/maps
 
 
 | Use case reference number... | |
@@ -16,24 +11,23 @@
 | Participating Actors |   |
 | Goal | User can add a new habit |
 | Trigger | User presses the Add button |
-| Precondition | User logged in |
-| Postcondition |  |
-| Basic Flow 1 | User presses 'Add' button |
-| 2 | Switch to 'Add' activity |
-| 3 | Select 'Habit' as what we are adding |
-| 4 | System prompts for Habit title, reason, date to start, days active |
-| 5 | User presses done/finish |
-| 6 | System adds new Habit to backend/elastic search |
-| 7 | Return to main activity |
-| Exceptions  6a | If a habit with that title for that user already exists |
-| 6a.1 | System displays error |
-| 6a.2 | System returns to step 4 | 
-| 6b | Habit title more than 20 characters |
-| 6b.1 | System displays error for the title |
-| 6b.2 | System returns to step 4 |
-| 6c | Habit reason is more than 30 characters |
-| 6c.1 | System displays error for reason |
-| 6c.2 | System returns to step 4 | 
+| Precondition | Viewing Habit list |
+| Postcondition | Habit is added to Habit list |
+| Basic Flow 1 | User presses 'New' button |
+| 2 | Switch to 'NewHabit' activity |
+| 3 | System prompts for Habit title, reason, date to start, days active |
+| 4 | User presses done/finish |
+| 5 | System adds new Habit to backend/elastic search |
+| 6 | Return to List Habit Activity |
+| Exceptions  4a | If a habit with that title for that user already exists |
+| 4a.1 | System displays error |
+| 4a.2 | System returns to step 4 | 
+| 4b | Habit title more than 20 characters |
+| 4b.1 | System displays error for the title |
+| 4b.2 | System returns to step 4 |
+| 4c | Habit reason is more than 30 characters |
+| 4c.1 | System displays error for reason |
+| 4c.2 | System returns to step 4 | 
 | Related User stories | US 01.01.01 <br/> US 01.02.01 <br/> US 01.06.01 |
 
 
@@ -62,8 +56,19 @@
 | --- | --- |
 | Use Case Name | ViewHabitList |
 | Participating Actors |   |
-| Goal | User can view their current habits, with a status indicator on each, sorted by when they are due |
-| Trigger | Login/Main app view (open app from cold start) |
+| Goal | User can view their current habits |
+| Trigger | User selects HabitList from main screen |
 | Precondition | User logged in |
 | Related User stories | US 01.03.01 <br/> US 01.07.01 <br/> US 01.08.01 <br/>  |
+
+
+| Use case reference number... | |
+| --- | --- |
+| Use Case Name | ViewHabit |
+| Participating Actors | participant |
+| Goal | User can view their habit details and habit event history |
+| Trigger | User selects a habit from the ViewHabitList activity |
+| Precondition | User logged in, habit selected |
+| Postcondition | Display habit details |
+| Related User stories | US 01.03.01 |
 
