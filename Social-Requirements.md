@@ -1,5 +1,5 @@
 
-| Use case reference number... | |
+| UC 03.01 | |
 | --- | --- |
 | Use Case Name | Inter-User Access |
 | Participating Actors | Follower and Followee (both users with device) |
