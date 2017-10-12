@@ -13,7 +13,7 @@ Complete all of UC 01.XX, 02.XX
 * ViewHabitHistory UC 01.10
 * CreateUser UC 02.01
 * LoginUser UC 02.02
-* User Event History Mapping UC 06.02.01
+* User Event History Mapping UC 04.01
 
 
 ## Project Part 5
