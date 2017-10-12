@@ -1,2 +1,4 @@
 ## Project Part 2:
-1. [Requirements](https://github.com/CMPUT301F17T21/StylePoints/wiki/Requirements)
+- [Requirements](https://github.com/CMPUT301F17T21/StylePoints/wiki/Requirements)
+- [Release Planning](https://github.com/CMPUT301F17T21/StylePoints/wiki/Release-Planning)
+- [Glossary](https://github.com/CMPUT301F17T21/StylePoints/wiki/Glossary-and-Information-Sources)
