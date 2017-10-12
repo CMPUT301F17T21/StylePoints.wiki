@@ -148,3 +148,27 @@
 | 4.2 | return to step 3 |
 | Related User stories | US 02.01.01 <br/> US 02.02.01 <br/> US 02.03.01 <br/> US 02.05.01 <br/> US 06.01.01 |
  
+
+| UC 01.09 | |
+| --- | --- |
+| Use Case Name | DeleteHabitEvent |
+| Participating Actors |   |
+| Goal | User can delete an existing habit event |
+| Trigger | User presses the delete button |
+| Precondition | Editing a habit event |
+| Postcondition | Habit event removed from habit history |
+| Basic Flow 1 | User presses 'delete' button |
+| 3 | System prompts for confirmation |
+| 4 | System removes habit event from backend/elastic search |
+| 5 | Return to HabitView Activity |
+| Related User stories | US 02.06.01 |
+
+| UC 01.10 ||
+| --- | --- |
+| Use Case Name | ViewHabitHistory |
+| Participating Actors | |
+| Goal | View habit history sorted in reverse chronological order |
+| Trigger | ??? |
+| Basic Flow 1 | User selects options to filter by |
+| 2 | System updates list with events that match the filter (type, comment contains word) |
+| Related User stories | 04.01.01 <br/> 04.02.01 <br/> 04.03.01 |
