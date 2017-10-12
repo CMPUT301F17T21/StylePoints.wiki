@@ -1,6 +1,6 @@
 | UC 04.01 | |
 | --- | --- |
-| Use Case Name | Followee Event Geolocation |
+| Use Case Name | Geolocation (Followee Event Geolocation) |
 | Participating Actors | Follower (User) |
 | Goal | Follower can mark most recent followee events (for each habit) on a map|
 | Trigger | User presses Map Events button on Social Feed Control activity |
