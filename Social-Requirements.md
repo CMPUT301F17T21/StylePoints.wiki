@@ -11,12 +11,12 @@
 | 2 | Follower enters the followee user name and an optional comment |
 | 3 | Follower presses Submit button |
 | 4 | Device returns to parent page (Followee Control activity) |
-| Exception 3.01.01 | Connection breaks down between follower and followee during submission | 
-| 3.01.02 | Display connection error |
-| 3.01.03 | Go to step 2 |
-| Exception 3.02.01 | Follow-requests to followee submitted more than once, or while permission is already granted | 
-| 3.01.02 | Display request duplication error |
-| 3.01.03 | Go to step 2 |
+| Exception 3.01.01a | Connection breaks down between follower and followee during submission | 
+| 3.01.02a | Display connection error |
+| 3.01.03a | Go to step 2 |
+| Exception 3.02.01b | Follow-requests to followee submitted more than once, or while permission is already granted | 
+| 3.01.02b | Display request duplication error |
+| 3.01.03b | Go to step 2 |
 | Related User stories | US 05.01.01 |
 
 | UC 03.02 | |
@@ -34,9 +34,9 @@
 | 2 | The specific follow-request is displayed |
 | 3 | Followee presses Accept button |
 | 4 | Follower is notified that the follow-request is accepted |
-| Exception 3.1.1 | Connection breaks down between follower and followee when accepting follow-request | 
-| 3.1.2 | Display connection error |
-| 3.1.3 | Go to step 2 |
+| Exception 03.02.01 | Connection breaks down between follower and followee when accepting follow-request | 
+| 03.02.02 | Display connection error |
+| 03.02.03 | Go to step 2 |
 | Related User stories | US 05.02.01 |
 
 | UC 03.03 | |
@@ -53,9 +53,9 @@
 | 2 | The specific follow-request is displayed |
 | 3 | Followee presses Reject button |
 | 4 | Follower is notified that the follow-request is rejected |
-| Exception 3.1.1 | Connection breaks down between follower and followee when rejecting accepting follow-request | 
-| 3.1.2 | Display error on connection error |
-| 3.1.3 | Go to step 2 |
+| Exception 03.03.01 | Connection breaks down between follower and followee when rejecting accepting follow-request | 
+| 03.03.02 | Display error on connection error |
+| 03.03.03 | Go to step 2 |
 | Related User stories | |
 
 | UC 03.04 | |
