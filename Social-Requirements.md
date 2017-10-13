@@ -39,7 +39,7 @@
 | 3.1.3 | Go to step 2 |
 | Related User stories | US 05.02.01 |
 
-| UC 03.02 | |
+| UC 03.03 | |
 | --- | --- |
 | Use Case Name | DenyFollowerRequest |
 | Participating Actors | Followee and Follower (passive) |
@@ -58,7 +58,7 @@
 | 3.1.3 | Go to step 2 |
 | Related User stories | |
 
-| UC 03.02 | |
+| UC 03.04 | |
 | --- | --- |
 | Use Case Name | ViewFolloweeHabit |
 | Participating Actors | User |
