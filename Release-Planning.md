@@ -1,4 +1,5 @@
-![](https://github.com/CMPUT301F17T21/StylePoints/blob/master/doc/ProjectTimelinePicture.png)## Project Part 4
+![](https://github.com/CMPUT301F17T21/StylePoints/blob/master/doc/ProjectTimelinePicture.png)
+## Project Part 4
 Complete all of UC 01.XX, 02.XX
 
 * AddHabit UC 01.01
