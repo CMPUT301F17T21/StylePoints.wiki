@@ -28,4 +28,4 @@
 | 3 | A map, with event markers, is generated |
 | Exception 4.02.01 | After filtering the event list contains no events for mapping |
 | 4.02.02 | Map regardless, and notify the user that no events exist given the specified filter |
-| Related User stories | US 06.01.01, US 06.03.01 - US 06.04.01 |
+| Related User stories | US 06.02.01 |
