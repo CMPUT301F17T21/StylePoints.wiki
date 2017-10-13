@@ -32,3 +32,15 @@ Complete all of UC 01.XX, 02.XX
 
 ## Project Part 5
 Complete UC 03.XX, UC 04.XX
+* SendFollowRequest UC 03.01
+    * Planned Completion: November 27, 2017
+* AcceptFollowRequest UC 03.02
+    * Planned Completion: November 27, 2017
+* DenyFollowerRequest UC 03.03
+    * Planned Completion: November 27, 2017
+* ViewFoloweeHabit UC 03.04
+    * Planned Completion: November 27, 2017
+* FoloweeGeolocation UC 04.01
+    * Planned Completion: December 4, 2017
+* SelfGeolocation UC 04.02
+    * Planned Completion: December 4, 2017
