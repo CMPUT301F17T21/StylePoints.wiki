@@ -11,12 +11,12 @@
 | 2 | Follower enters the followee user name and an optional comment |
 | 3 | Follower presses Submit button |
 | 4 | Device returns to parent page (Followee Control activity) |
-| Exception 3.1.1 | Connection breaks down between follower and followee during submission | 
-| 3.1.2 | Display connection error |
-| 3.1.3 | Go to step 2 |
-| Exception 3.2.1 | Follow-requests to followee submitted more than once, or while permission is already granted | 
-| 3.1.2 | Display request duplication error |
-| 3.1.3 | Go to step 2 |
+| Exception 3.01.01 | Connection breaks down between follower and followee during submission | 
+| 3.01.02 | Display connection error |
+| 3.01.03 | Go to step 2 |
+| Exception 3.02.01 | Follow-requests to followee submitted more than once, or while permission is already granted | 
+| 3.01.02 | Display request duplication error |
+| 3.01.03 | Go to step 2 |
 | Related User stories | US 05.01.01 |
 
 | UC 03.02 | |
