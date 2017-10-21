@@ -12,7 +12,9 @@
 | 4 | The participant scope can be changed, such as select a specific followee, or all followee (with or without user) |
 | 5 | The range of events (from current position) marked can be specified by a drop down list (currently None or 5 km) |
 | Exception 4.01.01 | After filtering the event list contains no mappable events |
-| 4.01.02 | Map regardless, and notify the user that no events exist given the specified filter |
+| 4.01.01a | Map regardless, and notify the user that no events exist given the specified filter |
+| 4.01.02 | No GPS available for viewing events in 5km radius |
+|| Display Error message "No GPS available, can not search nearby events without GPS"|
 | Related User stories | US 06.01.01, US 06.03.01 - US 06.04.01 |
 
 | UC 04.02 | |
@@ -27,5 +29,7 @@
 | 2 | User presses the Map Events button |
 | 3 | A map, with event markers, is generated |
 | Exception 4.02.01 | After filtering the event list contains no events for mapping |
-| 4.02.02 | Map regardless, and notify the user that no events exist given the specified filter |
+|  | Map regardless, and notify the user that no events exist given the specified filter |
+| 4.02.02 | No GPS available |
+|| Display error message "No GPS available", show default map location? |
 | Related User stories | US 06.02.01 |
