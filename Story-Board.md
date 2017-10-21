@@ -5,9 +5,8 @@ The link above will let you navigate through the storyboard, as it was planned o
 Main Login Screen:
 
 ![](https://github.com/CMPUT301F17T21/StylePoints/blob/master/StoryBoard/1%20-%20Login%20Screen.png)
-
+*****ADD LOGOUT BUTTON**
 [From Login] Home Screen:
-
 ![](https://github.com/CMPUT301F17T21/StylePoints/blob/master/StoryBoard/2%20-%20Home.png)
 
 [From Home Screen] My Habits Screen (accessible from home screen by My Habits button):
