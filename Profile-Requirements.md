@@ -34,3 +34,13 @@
 | 2c | Device offline |
 | 2c.1 | Display error telling user to connect to internet
 | Related User stories | US 03.01.01 |
+
+| UC 02.03 | |
+| --- | --- |
+| Use Case Name | LogoutUser |
+| Participating Actors |   |
+| Goal | User logs out of their account and exits main page |
+| Trigger | When a user is logged in (main menu on logout button press)|
+| Postcondition | User logged out and returned to login menu |
+| Basic Flow 1 | User clicks logout button at top of main page |
+| Related User stories | US 03.01.01 |
