@@ -44,13 +44,13 @@
 | 5 | System modifies Habit in backend/elastic search |
 | 6 | Return to List Habit Activity |
 | Exceptions  4a | If a habit with that title for that user already exists |
-| 4a.1 | System displays error |
+| 4a.1 | System displays error "A habit with that name already exists" |
 | 4a.2 | System returns to step 4 | 
 | 4b | Habit title more than 20 characters |
-| 4b.1 | System displays error for the title |
+| 4b.1 | System displays error "Title can not be longer than 20 characters" |
 | 4b.2 | System returns to step 4 |
 | 4c | Habit reason is more than 30 characters |
-| 4c.1 | System displays error for reason |
+| 4c.1 | System displays error "Reason can not be more than 30 characters" |
 | 4c.2 | System returns to step 4 | 
 | Related User stories | US 01.01.01 <br/> US 01.02.01 <br/> US 01.04.01 <br/> US 01.06.01 |
 
@@ -170,5 +170,7 @@
 | Goal | View habit history sorted in reverse chronological order |
 | Trigger | press view  |
 | Basic Flow 1 | User selects options to filter by |
-| 2 | System updates list with events that match the filter (type, comment contains word) |
+| 2 | User optionally selects type of habit from a dropdown |
+| 3 | User optionally enters a keyword that the habit event must contain |
+| 4 | System displays list of habit events that match the habit type selected in step 2, and keyword in step 3 |
 | Related User stories | 04.01.01 <br/> 04.02.01 <br/> 04.03.01 |
