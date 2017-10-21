@@ -174,3 +174,19 @@
 | 3 | User optionally enters a keyword that the habit event must contain |
 | 4 | System displays list of habit events that match the habit type selected in step 2, and keyword in step 3 |
 | Related User stories | 04.01.01 <br/> 04.02.01 <br/> 04.03.01 |
+
+
+
+
+| UC 01.11 | |
+| --- | --- |
+| Use Case Name | PhotoStorage |
+| Participating Actors | system administrator |
+| Goal | Photo storage is less than 64kB |
+| Trigger | User attaches picture to habit event |
+| Precondition | User adding/editing a habit event |
+| Postcondition | photo stored |
+| Basic Flow 1 | User creates/saves the habit event |
+| 2 | If the photo is too large, resize it to 64kB |
+| 3 | Save image to backend |
+| Related User stories | US 02.07.01 <br/> US 02.03.01 <br/> US 02.05.01 |
