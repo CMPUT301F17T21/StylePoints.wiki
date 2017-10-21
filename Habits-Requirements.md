@@ -111,7 +111,9 @@
 | Exceptions  4 | Comment is more than 20 characters |
 | 4.1 | Display error under comment field |
 | 4.2 | return to step 3 |
-| Related User stories | US 02.01.01 <br/> US 02.02.01 <br/> US 02.03.01 <br/> US 06.01.01 |
+| 5 | No network connection |
+| 5.1 | Save event locally, make note of addition, and sync changes when connection re-established |
+| Related User stories | US 02.01.01 <br/> US 02.02.01 <br/> US 02.03.01 <br/> US 06.01.01 <br/> US 07.01.01|
  
 
 
@@ -146,7 +148,9 @@
 | Exceptions  4 | Comment is more than 20 characters |
 | 4.1 | Display error under comment field |
 | 4.2 | return to step 3 |
-| Related User stories | US 02.01.01 <br/> US 02.02.01 <br/> US 02.03.01 <br/> US 02.05.01 <br/> US 06.01.01 |
+| 5 | No network connection |
+| 5.1 | Save event locally, and make note to sync when network connection re-established|
+| Related User stories | US 02.01.01 <br/> US 02.02.01 <br/> US 02.03.01 <br/> US 02.05.01 <br/> US 06.01.01 <br/> US 07.01.01|
  
 
 | UC 01.09 | |
@@ -161,7 +165,9 @@
 | 3 | System prompts for confirmation |
 | 4 | System removes habit event from backend/elastic search |
 | 5 | Return to HabitView Activity |
-| Related User stories | US 02.06.01 |
+| Exceptions 4 | No network connection |
+| 4.1 | Make note of the deletion, and sync changes when network connection restored |
+| Related User stories | US 02.06.01 <br/> US 07.01.01 |
 
 | UC 01.10 ||
 | --- | --- |
