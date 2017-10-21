@@ -24,6 +24,9 @@
 | 4c | Habit reason is more than 30 characters |
 | 4c.1 | System displays error for reason |
 | 4c.2 | System returns to step 4 | 
+| 5 | No network connection / no server connection |
+| 5.1 | Display error to user "Can not add a Habit Type while offline" |
+| 5.2 | Return to step 3 |
 | Related User stories | US 01.01.01 <br/> US 01.02.01 <br/> US 01.06.01 |
 
 
@@ -52,6 +55,9 @@
 | 4c | Habit reason is more than 30 characters |
 | 4c.1 | System displays error "Reason can not be more than 30 characters" |
 | 4c.2 | System returns to step 4 | 
+| 5 | No network connection / no server connection |
+| 5.1 | Display error to user "Can not edit a Habit Type while offline" |
+| 5.2 | Return to step 3 |
 | Related User stories | US 01.01.01 <br/> US 01.02.01 <br/> US 01.04.01 <br/> US 01.06.01 |
 
 
@@ -65,9 +71,12 @@
 | Precondition | Editing a habit |
 | Postcondition | Related habit events also deleted |
 | Basic Flow 1 | User presses 'delete' button |
-| 3 | System prompts for confirmation |
-| 4 | System removes Habit from backend/elastic search |
-| 5 | Return to List Habit Activity |
+| 2 | System prompts for confirmation |
+| 3 | System removes Habit from backend/elastic search |
+| 4 | Return to List Habit Activity |
+| Exceptions 4 | No network connection / no server connection |
+| 5.1 | Display error to user "Can not delete a Habit Type while offline" |
+| 5.2 | Return to step 1 |
 | Related User stories | US 01.05.01 |
 
 
