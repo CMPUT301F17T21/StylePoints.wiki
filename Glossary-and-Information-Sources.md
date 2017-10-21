@@ -1,6 +1,5 @@
 ## Glossary
 * user - A user is a person who uses a computer or network service<sup>[1]</sup>
-* participant - In this context, a synonym to user.
 * habit type - An action with a defined schedule of execution or completion.
 * habit event - A specific instance of an action being executed or completed, with a date of execution or completion specified.
 * map marker: A marker identifies a location on a map.<sup>[3]</sup>
