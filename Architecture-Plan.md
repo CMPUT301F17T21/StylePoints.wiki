@@ -21,6 +21,7 @@ For interacting with ElasticSearch I think we should use the `Retrofit` library 
 
 #### Tutorials:
 * https://codelabs.developers.google.com/codelabs/build-app-with-arch-components/index.html#0
+* https://medium.com/google-developers/viewmodels-a-simple-example-ed5ac416317e
 
 #### Examples:
 https://github.com/googlesamples/android-architecture-components
