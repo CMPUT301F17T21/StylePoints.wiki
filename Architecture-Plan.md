@@ -7,7 +7,7 @@ Other useful guides:
 
 * https://guides.codepath.com/android
 * https://medium.com/google-developers/viewmodels-and-livedata-patterns-antipatterns-21efaef74a54
-
+* https://developer.android.com/training/index.html
 
 ### Backend
 Two classes of data in our app:
