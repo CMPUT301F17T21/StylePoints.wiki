@@ -9,6 +9,7 @@ Other useful guides:
 * https://medium.com/google-developers/viewmodels-and-livedata-patterns-antipatterns-21efaef74a54
 * https://developer.android.com/training/index.html
 * https://developer.android.com/topic/libraries/support-library/features.html#app-components
+* https://medium.com/@marco_cattaneo/integrate-dagger-2-with-room-persistence-library-in-few-lines-abf48328eaeb
 
 ### Backend
 Two classes of data in our app:
