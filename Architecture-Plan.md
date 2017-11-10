@@ -23,7 +23,11 @@ For interacting with ElasticSearch I think we should use the `Retrofit` library 
 * https://codelabs.developers.google.com/codelabs/build-app-with-arch-components/index.html#0
 
 #### Examples:
+https://github.com/googlesamples/android-architecture-components
+* I mostly reference the `BasicSample` app
 
+https://github.com/googlesamples/android-architecture
+* Mostly reference `todo-mvvm-live`
 
 
 ### User Interface (UI)
