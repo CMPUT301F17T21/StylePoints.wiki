@@ -3,7 +3,10 @@ Based of [Google's architecture guidelines](https://developer.android.com/topic/
 
 ![](https://developer.android.com/topic/libraries/architecture/images/final-architecture.png)
 
-Other useful guides: https://guides.codepath.com/android
+Other useful guides: 
+
+* https://guides.codepath.com/android
+* https://medium.com/google-developers/viewmodels-and-livedata-patterns-antipatterns-21efaef74a54
 
 
 ### Backend
