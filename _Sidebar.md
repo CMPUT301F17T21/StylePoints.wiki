@@ -1,4 +1,6 @@
 ### [Home](https://github.com/CMPUT301F17T21/StylePoints/wiki)
+### [Contributing Guidelines](https://github.com/CMPUT301F17T21/StylePoints/wiki/Contributing-Guidelines)
+### [Architecture Plan](https://github.com/CMPUT301F17T21/StylePoints/wiki/Architecture-Plan)
 
 ### Project Part 2
 * [Requirements](https://github.com/CMPUT301F17T21/StylePoints/wiki/Requirements)
