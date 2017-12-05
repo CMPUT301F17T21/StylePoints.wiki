@@ -1,3 +1,4 @@
+[Commercial](https://www.youtube.com/watch?v=CET5E4Kgp7E&feature=youtu.be)
 ## Project Part 2:
 - [Requirements](https://github.com/CMPUT301F17T21/StylePoints/wiki/Requirements)
 - [Release Planning](https://github.com/CMPUT301F17T21/StylePoints/wiki/Release-Planning)
