@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F17T21/StylePoints/blob/master/301ProjectUML%20-%20Page%201.png)
+![UML](https://github.com/CMPUT301F17T21/StylePoints/blob/master/doc/301P1%20-%20Page%201.png)
